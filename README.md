@@ -1,4 +1,4 @@
-# Splunk Parasite
+# NEW TITLE
 
 Hands-on Splunk labs by Jayasurya D K.
 Log ingestion, Active Directory, SPL searches, detections.
