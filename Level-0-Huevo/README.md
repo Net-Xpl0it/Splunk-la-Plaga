@@ -17,10 +17,10 @@ Sister lab of my [Azure SOC Lab](https://github.com/Net-Xpl0it/Microsoft-Securit
 |---|---|
 | VPC, subnet, gateway, route | Done |
 | Security groups | Done |
-| EC2 instances | Planned |
-| Splunk Enterprise | Planned |
-| Active Directory | Planned |
-| Sysmon and Universal Forwarder | Planned |
+| EC2 instances | Done |
+| Splunk Enterprise | Done |
+| Active Directory | Done |
+| Sysmon and Universal Forwarder | Done |
 | Attacks | Planned |
 | Detections | Planned |
 
