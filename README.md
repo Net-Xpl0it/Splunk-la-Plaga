@@ -1,4 +1,4 @@
-# NEW TITLE
+# Splunk la Plaga: Active Directory Detection Lab
 
 Hands-on Splunk labs by Jayasurya D K.
 Log ingestion, Active Directory, SPL searches, detections.
@@ -10,4 +10,4 @@ Built and tested in my own lab. Setup, searches and screenshots included.
 
 | Project | Tools | What it shows |
 |---------|-------|---------------|
-| [Level 0 (Huevo)](Level-0-Huevo/) | Splunk Enterprise, Universal Forwarder, Sysmon, Active Directory, SPL, Atomic Red Team, Hydra | Windows and AD logs into Splunk, simulated attacks, and the searches that catch them |
+| [Level 0 (Huevo)](Level-0-Huevo/) | Splunk Enterprise, Universal Forwarder, Sysmon, Active Directory, SPL, Atomic Red Team, Hydra | Windows and AD logs into Splunk. Attacks and detections next. |
