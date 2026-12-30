@@ -8,10 +8,10 @@ One village, one castle, one watcher. Everything the village does ends up in Spl
 
 | Host | OS | Role | Status |
 |---|---|---|---|
-| splunk-server | Ubuntu 24.04 | Splunk Enterprise | Planned |
-| ADDC01 | Windows Server 2022 | Domain controller | Planned |
-| EMP-WS01 | Windows Server 2022 | Domain member | Planned |
-| EMP-WS02 | Windows Server 2022 | Domain member | Planned |
+| splunk-server | Ubuntu 26.04 | Splunk Enterprise | Done |
+| ADDC01 | Windows Server 2022 | Domain controller | Done |
+| EMP-WS01 | Windows Server 2022 | Domain member | Done |
+| kali | Kali Linux | Attack box | Planned |
 
 ## Network
 
@@ -43,5 +43,5 @@ One village, one castle, one watcher. Everything the village does ends up in Spl
 
 - **Public subnet, locked doors.** No NAT Gateway, so no drain on credits. Only my IP gets in.
 - **Splunk stays off the domain.** If the castle falls, the evidence survives.
-- **Two members.** One to get infected, one to catch it spreading.
+- **One member, one attacker.** EMP-WS01 takes the hit, Kali throws it.
 - **In production** the servers would sit in a private subnet behind a VPN or bastion.
