@@ -21,8 +21,8 @@ Sister lab of my [Azure SOC Lab](https://github.com/Net-Xpl0it/Microsoft-Securit
 | Splunk Enterprise | Done |
 | Active Directory | Done |
 | Sysmon and Universal Forwarder | Done |
-| Attacks | Planned |
-| Detections | Planned |
+| Attacks | Done |
+| Detections | Done |
 
 ## Contents
 
