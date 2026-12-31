@@ -76,6 +76,6 @@ Both hosts reporting.
 
 ## Next
 
-- Kali attack box
+- Attacks from my own machine
 - Attack simulations
 - SPL detections and alerts
