@@ -10,4 +10,4 @@ Built and tested in my own lab. Setup, searches and screenshots included.
 
 | Project | Tools | What it shows |
 |---------|-------|---------------|
-| [Level 0 (Huevo)](Level-0-Huevo/) | Splunk Enterprise, Universal Forwarder, Sysmon, Active Directory, SPL, Atomic Red Team, Hydra | Windows and AD logs into Splunk. Attacks and detections next. |
+| [Level 0 (Huevo)](Level-0-Huevo/) | Splunk Enterprise, Universal Forwarder, Sysmon, Active Directory, SPL, Atomic Red Team | Windows and AD logs into Splunk. RDP brute force and Kerberoasting, hunted and documented. |

@@ -29,7 +29,6 @@ Sister lab of my [Azure SOC Lab](https://github.com/Net-Xpl0it/Microsoft-Securit
 - [Architecture](architecture/)
 - [Setup](setup/)
 - [Events](events/)
-- [Detections](detections/)
 - [Troubleshooting](troubleshooting.md)
 
 ## Note

@@ -74,8 +74,3 @@ Both hosts reporting.
 
 ![Logs by host](images/05-logs-by-host.png)
 
-## Next
-
-- Attacks from my own machine
-- Attack simulations
-- SPL detections and alerts
